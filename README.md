@@ -62,7 +62,7 @@ to the bot while it is offline and delivers them in order as soon as you start i
   want nothing to go missing, or re-enter anything that got no reply.
 - Messages that get no reply simply have not been processed yet.
 
-## Setup on your Mac
+## Setup on your Machine
 
 1. Create the bot: in Telegram talk to @BotFather, send `/newbot`, copy the token.
 2. Install uv once: `brew install uv` (or `curl -LsSf https://astral.sh/uv/install.sh | sh`).
