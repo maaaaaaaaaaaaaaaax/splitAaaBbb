@@ -1,0 +1,15 @@
+[Unit]
+Description=Flat expenses Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/splitbot
+EnvironmentFile=/home/pi/splitbot/.env
+ExecStart=/home/pi/splitbot/.venv/bin/python /home/pi/splitbot/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
